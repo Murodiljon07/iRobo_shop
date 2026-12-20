@@ -28,7 +28,7 @@ export default function RootLayout({
       <body className="flex min-h-dvh flex-col bg-neutral-50 antialiased">
         <Providers>
           <Navbar />
-          <div className="flex flex-1 flex-col">{children}</div>
+          <main className="flex flex-1 flex-col">{children}</main>
           <Footer />
           <FloatingSupport />
         </Providers>

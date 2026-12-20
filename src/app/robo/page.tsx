@@ -1,11 +1,24 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import CategoryCards from "@/components/CategoryCards";
 import ProductGrid from "@/components/ProductGrid";
+import EmptyRobot from "@/components/EmptyRobot";
 import { categories, getCategory } from "@/lib/categories";
 import { products } from "@/lib/products";
-import EmptyRobot from "@/components/EmptyRobot";
 
-export default async function Robo({
+export default function RoboPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ category?: string }>;
+}) {
+  return (
+    <Suspense fallback={<RoboFallback />}>
+      <RoboContent searchParams={searchParams} />
+    </Suspense>
+  );
+}
+
+async function RoboContent({
   searchParams,
 }: {
   searchParams: Promise<{ category?: string }>;
@@ -20,7 +33,6 @@ export default async function Robo({
     ]),
   );
 
-  // Kategoriya tanlanmagan: kartochkalar ro'yxati
   if (!active) {
     return (
       <main className="mx-auto w-full max-w-5xl px-4 pb-32 pt-24 md:pb-16 md:pt-20">
@@ -41,7 +53,6 @@ export default async function Robo({
     );
   }
 
-  // Kategoriya tanlangan: shu kategoriyadagi mahsulotlar
   const list = products.filter((p) => p.category === active.slug);
 
   return (
@@ -70,6 +81,14 @@ export default async function Robo({
       </header>
 
       {list.length > 0 ? <ProductGrid products={list} /> : <EmptyRobot />}
+    </main>
+  );
+}
+
+function RoboFallback() {
+  return (
+    <main className="mx-auto w-full max-w-5xl px-4 pb-32 pt-24 md:pb-16 md:pt-20">
+      <p className="text-neutral-500">Yuklanmoqda...</p>
     </main>
   );
 }
