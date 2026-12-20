@@ -28,7 +28,7 @@ const news: NewsItem[] = [
 
 export default function HomePage() {
   return (
-    <div className="px-4 py-6">
+    <div className="px-4 py-6 mt-10 md:px-0 md:mt-20">
       <NewsCarousel items={news} interval={5000} />
       <ProductGrid products={products} />
     </div>
