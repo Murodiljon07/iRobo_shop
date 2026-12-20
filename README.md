@@ -1,37 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 iRobotShop
 
-## Getting Started
+**iRobotShop** robotexnika va robototexnika mahsulotlari uchun onlayn do'kon. Do'konda robot to'plamlari, mikrokontrollerlar, sensorlar, motorlar, mexanik qismlar, ta'lim robotlari va asboblar bir joyda jamlangan.
 
-First, run the development server:
+Loyihaning maqsadi robototexnika bilan qiziqqan har bir kishiga, boshlovchidan professionalgacha, kerakli qismlarni qulay va tushunarli tarzda topish imkonini berishdir.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Asosiy imkoniyatlar
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Kategoriyalar bo'yicha katalog:** robotlar kategoriya kartochkalari orqali tanlanadi, har bir kategoriyada mahsulotlar soni ko'rinadi.
+- **Savat:** mahsulotlarni savatga qo'shish, miqdorini o'zgartirish va olib tashlash. Savat sahifa yangilanganda ham saqlanib qoladi.
+- **Mahsulot kartochkalari:** narx, eski narx, chegirma, reyting va yorliqlar (Yangi, Chegirma, Hit) bilan.
+- **Solishtirish:** turli robotlarni yonma-yon taqqoslash imkoniyati (tez orada).
+- **Yordam markazi:** ko'p so'raladigan savollar, yetkazib berish, kafolat va qaytarish shartlari, aloqa ma'lumotlari.
+- **Har doim qo'lda turgan yordam tugmasi:** sayt bo'ylab ishlaydigan suzuvchi yordam tugmasi.
+- **Mobil moslashuvchanlik:** telefon, planshet va kompyuterda qulay ishlaydi.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎨 Dizayn
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Sayt robot mavzusida loyihalangan: bo'sh holatlar, 404 sahifasi va "tez orada" sahifalarida animatsiyali robotlar foydalanuvchini kutib oladi. Dizayn minimalistik, oq-kulrang fonda ko'k aksent bilan yozilgan.
 
-## Learn More
+Animatsiyalar `prefers-reduced-motion` sozlamasini hurmat qiladi, ya'ni harakatni kamaytirish yoqilgan foydalanuvchilar uchun ular o'chadi.
 
-To learn more about Next.js, take a look at the following resources:
+## 🗂 Kategoriyalar
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Kategoriya           | Nima topiladi                                             |
+| -------------------- | --------------------------------------------------------- |
+| Robot to'plamlari    | Noldan yig'ib chiqish uchun tayyor to'plamlar             |
+| Kontrollerlar        | Arduino, ESP32, Raspberry Pi va boshqa mikrokontrollerlar |
+| Sensorlar            | Masofa, harakat, harorat va kamera sensorlari             |
+| Motorlar va servolar | DC, servo, shagovoy motorlar va drayverlar                |
+| Shassi va mexanika   | G'ildiraklar, platformalar, qo'llar va mexanik qismlar    |
+| Ta'lim robotlari     | Maktab va kurslar uchun o'quv robotlari                   |
+| Asboblar             | Lehim, multimetr, simlar va yig'ish uchun asboblar        |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠 Texnologiyalar
 
-## Deploy on Vercel
+- [Next.js](https://nextjs.org/) (App Router)
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🚧 Rejalar
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# iRobo_shop
+- [ ] Mahsulotlarni solishtirish sahifasini to'liq ishga tushirish
+- [ ] Buyurtma berish va to'lov tizimini ulash
+- [ ] Mahsulotlarni backend API orqali boshqarish
+- [ ] Foydalanuvchi akkaunti va buyurtmalar tarixi
+- [ ] Qidiruv va filtrlash (narx, reyting, brend bo'yicha)
+
+## 📸 Skrinshotlar
+
+> Bu yerga sayt skrinshotlarini qo'shing:
+>
+> `![Bosh sahifa](docs/screenshots/home.png)`
+
+## 📬 Aloqa
+
+- Email: support@irobotshop.uz
+- Telegram: [@irobotshop](https://t.me/irobotshop)
+
+## 📄 Litsenziya
+
+Ushbu loyiha [MIT](LICENSE) litsenziyasi ostida tarqatiladi.
